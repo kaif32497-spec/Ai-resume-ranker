@@ -1,0 +1,2 @@
+We are looking for a data scientist with expertise in Python, machine learning, and NLP. 
+The candidate should have strong analytical skills and experience with pandas, scikit-learn, and deep learning frameworks.
